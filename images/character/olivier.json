@@ -1,0 +1,330 @@
+{
+  "textures": [
+    {
+      "image": "olivier.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 108,
+        "h": 135
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "serious_mhalf_fists",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "serious_mopen_fists",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "serious_smile_fists",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "angry_mhalf",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "angry",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "angry_mopen",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "neutral",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "neutral_eclosed",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "serious",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "shock",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "smile",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "smile_eclosed",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "smile_ehalf",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "smile_wave",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        },
+        {
+          "filename": "smile_wave_wink",
+          "rotated": false,
+          "trimmed": false,
+          "sourceSize": {
+            "w": 108,
+            "h": 135
+          },
+          "spriteSourceSize": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          },
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "w": 108,
+            "h": 135
+          }
+        }
+      ]
+    }
+  ]
+}
